@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width= , initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            background: url('page.jpg');
+            background-size: cover;
+            height: auto;
+            width: 100%;
+            margin: 0;
+            padding: 0;
+        }
+
+        #fom {
+            padding-left: 3%;
+            border: 2px solid rgb(198, 70, 249);
+            height: auto;
+            width: 1000px;
+            margin-left: 25px;
+
+        }
+
+        #name,
+        #num,
+        #email {
+            width: 290px;
+            height: 30px;
+            background-color: blanchedalmond;
+            border-color: rgb(215, 177, 251);
+            padding: 0%;
+        }
+
+        #add {
+            width: 290px;
+            height: 40px;
+            background-color: blanchedalmond;
+            border-color: rgb(215, 177, 251);
+            margin-top: 3px;
+            padding: 0%;
+        }
+
+        p {
+            font-size: 15px;
+            color: blanchedalmond;
+            font-family: sans-serif;
+            margin-top: 15px;
+            margin-bottom: -8px;
+        }
+
+        #HEDING {
+            font-size: 30px;
+            text-align: center;
+            color: blanchedalmond;
+        }
+
+        #img-box {
+            width: 350px;
+            height: 220px;
+            float: right;
+            border: 1px solid rgb(42, 193, 5);
+            margin-top: -270px;
+            margin-right: 140px;
+            box-sizing: border-box;
+            position: relative;
+            display: flex;
+            flex-wrap: wrap;
+
+        }
+
+        #logo-pic {
+            width: 80px;
+            height: 80px;
+            box-sizing: border-box;
+            border: 1px solid rgb(66, 6, 71);
+            margin-left: 135px;
+            margin-top: -0px;
+            position: absolute;
+            border-radius: 40px;
+            outline: 1px solid transparent;
+            box-shadow: 0 0 0 0 transparent;
+        }
+
+        #img {
+            width: 100%;
+            height: 218px;
+            display: cover;
+
+        }
+
+        #img-bo {
+            top: 50px;
+            left: 30px;
+            position: absolute;
+            color: aliceblue;
+
+
+        }
+
+        #img-b {
+            top: 80px;
+            left: 30px;
+            position: absolute;
+            color: aliceblue;
+        }
+
+        #i {
+            top: 150px;
+            left: 30px;
+            position: absolute;
+            color: aliceblue;
+        }
+
+        #im {
+            top: 120px;
+            left: 30px;
+            position: absolute;
+            color: aliceblue;
+        }
+
+        #pic {
+            width: 200px;
+            height: 30px;
+        }
+
+        #submit {
+            width: 100px;
+            height: 20px;
+            margin-left: 0px;
+        }
+
+        #logo-p {
+            width: 80px;
+            height: 80px;
+            border-radius: 40px;
+        }
+
+        @media print {
+            body* {
+                visibility: hidden;
+            }
+
+            #img-box,
+            #img-box * {
+                visibility: visible;
+            }
+
+            #fom {
+                visibility: hidden;
+            }
+
+            #img-box {
+                position: relative;
+                top: 0px;
+                left: 0px;
+                width: 350px;
+            }
+
+            * {
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+        }
+
+        #print {
+            float: right;
+            bottom: 0px;
+            margin-right: 260px;
+            margin-top: -47px;
+        }
+
+        @media only screen and (min-width: 300px) and (max-width:480px) {
+
+            #fom {
+                padding-left: 3%;
+                border: 2px solid rgb(198, 70, 249);
+                height: auto;
+                width: 95%;
+                margin-left: 0.5%;
+
+            }
+
+            #name,
+            #num,
+            #email {
+                width: 90%;
+                height: 20px;
+                background-color: blanchedalmond;
+                border-color: rgb(215, 177, 251);
+                padding: 0%;
+            }
+
+            #add {
+                width: 90%;
+                height: 30px;
+                background-color: blanchedalmond;
+                border-color: rgb(215, 177, 251);
+                margin-top: 3px;
+                padding: 0%;
+            }
+
+            p {
+                font-size: 15px;
+                color: white;
+                font-family: sans-serif;
+                margin-top: 15px;
+                margin-bottom: -8px;
+            }
+
+            #HEDING {
+                font-size: 30px;
+                text-align: center;
+                color: blanchedalmond;
+            }
+
+            #img-box {
+                width: 99%;
+                height: 220px;
+                border: 1px solid rgb(42, 193, 5);
+                margin-top: 20px;
+                margin-left: 0.1%;
+                float: left;
+                position: relative;
+                box-sizing: border-box;
+
+            }
+
+            #logo-pic {
+                width: 80px;
+                height: 80px;
+                box-sizing: border-box;
+                border: 1px solid rgb(66, 6, 71);
+                margin-left: 135px;
+                margin-top: -0px;
+                position: absolute;
+                border-radius: 40px;
+                outline: 1px solid transparent;
+                box-shadow: 0 0 0 0 transparent;
+            }
+
+            #img {
+                width: 100%;
+                height: 218px;
+                display: cover;
+
+            }
+
+            #img-bo {
+                top: 50px;
+                left: 30px;
+                position: absolute;
+                color: white;
+
+
+            }
+
+            #img-b {
+                top: 80px;
+                left: 30px;
+                position: absolute;
+                color: white;
+            }
+
+            #i {
+                top: 150px;
+                left: 30px;
+                position: absolute;
+                color: white;
+            }
+
+            #im {
+                top: 120px;
+                left: 30px;
+                position: absolute;
+                color: white;
+            }
+
+            #pic {
+                width: 200px;
+                height: 30px;
+            }
+
+            #submit {
+                width: 100px;
+                height: 20px;
+                margin-left: -10px;
+            }
+
+            #logo-p {
+                width: 80px;
+                height: 80px;
+                border-radius: 40px;
+            }
+
+            @media print {
+                body* {
+                    visibility: hidden;
+                }
+
+                #img-box,
+                #img-box * {
+                    visibility: visible;
+                }
+
+                #fom {
+                    visibility: hidden;
+                }
+
+                #img-box {
+                    position: relative;
+                    top: 0px;
+                    left: 0px;
+                    width: 350px;
+                }
+            }
+
+            #print {
+                float: left;
+                bottom: 0px;
+                margin: 0px;
+                margin-left: 35%;
+            }
+        }
+
+        /* tablate responcive */
+
+
+        @media only screen and (min-width: 481px) and (max-width:800px) {
+
+            #fom {
+                padding-left: 3%;
+                border: 2px solid rgb(198, 70, 249);
+                height: auto;
+                width: 95%;
+                margin-left: 0.5%;
+
+            }
+
+            #name,
+            #num,
+            #email {
+                width: 90%;
+                height: 20px;
+                background-color: blanchedalmond;
+                border-color: rgb(215, 177, 251);
+                padding: 0%;
+            }
+
+            #add {
+                width: 90%;
+                height: 30px;
+                background-color: blanchedalmond;
+                border-color: rgb(215, 177, 251);
+                margin-top: 3px;
+                padding: 0%;
+            }
+
+            p {
+                font-size: 15px;
+                color: white;
+                font-family: sans-serif;
+                margin-top: 15px;
+                margin-bottom: -8px;
+            }
+
+            #HEDING {
+                font-size: 30px;
+                text-align: center;
+                color: blanchedalmond;
+            }
+
+            #img-box {
+                width: 99%;
+                height: 220px;
+                border: 1px solid rgb(42, 193, 5);
+                margin-top: 20px;
+                margin-left: 0.1%;
+                float: left;
+                box-sizing: border-box;
+
+            }
+
+            #logo-pic {
+                width: 80px;
+                height: 80px;
+                box-sizing: border-box;
+                border: 1px solid rgb(66, 6, 71);
+                margin-left: 135px;
+                margin-top: -0px;
+                position: absolute;
+                border-radius: 40px;
+                outline: 1px solid transparent;
+                box-shadow: 0 0 0 0 transparent;
+            }
+
+            #img {
+                width: 100%;
+                height: 218px;
+                display: cover;
+
+            }
+
+            #img-bo {
+                top: 50px;
+                left: 30px;
+                position: absolute;
+                color: aliceblue;
+
+
+            }
+
+            #img-b {
+                top: 80px;
+                left: 30px;
+                position: absolute;
+                color: aliceblue;
+            }
+
+            #i {
+                top: 150px;
+                left: 30px;
+                position: absolute;
+                color: aliceblue;
+            }
+
+            #im {
+                top: 120px;
+                left: 30px;
+                position: absolute;
+                color: aliceblue;
+            }
+
+            #pic {
+                width: 200px;
+                height: 30px;
+            }
+
+            #submit {
+                width: 100px;
+                height: 20px;
+                margin-left: -10px;
+            }
+
+            #logo-p {
+                width: 80px;
+                height: 80px;
+                border-radius: 40px;
+            }
+
+            @media print {
+                body* {
+                    visibility: hidden;
+                }
+
+                #img-box,
+                #img-box * {
+                    visibility: visible;
+                }
+
+                #fom {
+                    visibility: hidden;
+                }
+
+                #img-box {
+                    position: relative;
+                    top: 0px;
+                    left: 0px;
+                    width: 350px;
+                }
+            }
+
+            #print {
+                float: left;
+                bottom: 0px;
+                margin: 0px;
+                margin-left: 35%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+
+    <h2 id="HEDING">MAKE YOUR VISITING CARD</h2>
+    <div action="" id="fom">
+
+
+        <p>ENTER FULL NAME</p> <br>
+        <input type="text" id="name">
+        <br>
+        <p>ENTER PHONE NO.</p> <br>
+        <input type="number" id="num">
+        <br>
+        <p>ENTER EMAIL</p>
+        <br>
+        <input type="email" id="email">
+        <br>
+        <p>ADDRESS. </p>
+        <br>
+        <input type="text" id="add">
+        <br>
+        <p>UPLOAD PHOTO</p>
+        <br>
+        <input type="file" accept=".jpg" id="pic" onchange="stp()">
+
+        <button type="button" onclick="nam()" id="submit"> submit</button>
+
+        <div id="img-box">
+            <img src="card.jpg" id="img">
+
+            <div id="logo-pic">
+
+                <img id="logo-p">
+
+            </div>
+            <br>
+            <p id="img-bo"> </p>
+            <p id="img-b"> </p>
+            <p id="im"></p>
+            <p id="i"></p>
+
+        </div>
+
+        <button id="print" onclick="pri()">Print your card</button>
+
+
+        <script>
+            function nam() {
+
+                var a = document.getElementById("name").value;
+                var b = document.getElementById("num").value;
+                var c = document.getElementById("email").value;
+                var d = document.getElementById("add").value;
+
+                document.getElementById("img-bo").innerHTML = a;
+                document.getElementById("img-b").innerHTML = b;
+                document.getElementById("im").innerHTML = c;
+                document.getElementById("i").innerHTML = d;
+
+                var x = document.getElementById("pic").files[0];
+                var y = URL.createObjectURL(x);
+                document.getElementById("logo-p").src = y;
+            }
+
+            function pri() {
+                document.getElementById("HEDING").style.display = "block";
+                window.print();
+            }
+
+        </script>
+
+
+
+</body>
+
+</html>
