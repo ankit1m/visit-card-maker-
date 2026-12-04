@@ -138,33 +138,6 @@
             border-radius: 40px;
         }
 
-        @media print {
-            body* {
-                visibility: hidden;
-            }
-
-            #img-box,
-            #img-box * {
-                visibility: visible;
-            }
-
-            #fom {
-                visibility: hidden;
-            }
-
-            #img-box {
-                position: relative;
-                top: 0px;
-                left: 0px;
-                width: 350px;
-            }
-
-            * {
-                -webkit-print-color-adjust: exact;
-                print-color-adjust: exact;
-            }
-        }
-
         #print {
             float: right;
             bottom: 0px;
@@ -293,42 +266,13 @@
                 width: 80px;
                 height: 80px;
                 border-radius: 40px;
-            }
-
-            @media print {
-                body* {
-                    visibility: hidden;
-                }
-
-                #img-box,
-                #img-box * {
-                    visibility: visible;
-                }
-
-                #fom {
-                    visibility: hidden;
-                }
-
-                #img-box {
-                    position: relative;
-                    top: 0px;
-                    left: 0px;
-                    width: 350px;
-                }
-            }
-
-            #print {
-                float: left;
-                bottom: 0px;
-                margin: 0px;
-                margin-left: 35%;
-            }
-        }
+            } 
+                 
 
         /* tablate responcive */
 
 
-        @media only screen and (min-width: 481px) and (max-width:800px) {
+        @media only screen and (min-width: 581px) and (max-width:800px) {
 
             #fom {
                 padding-left: 3%;
@@ -450,35 +394,9 @@
                 border-radius: 40px;
             }
 
-            @media print {
-                body* {
-                    visibility: hidden;
-                }
+        
 
-                #img-box,
-                #img-box * {
-                    visibility: visible;
-                }
-
-                #fom {
-                    visibility: hidden;
-                }
-
-                #img-box {
-                    position: relative;
-                    top: 0px;
-                    left: 0px;
-                    width: 350px;
-                }
-            }
-
-            #print {
-                float: left;
-                bottom: 0px;
-                margin: 0px;
-                margin-left: 35%;
-            }
-        }
+        
     </style>
 </head>
 
@@ -525,7 +443,7 @@
 
         </div>
 
-        <button id="print" onclick="pri()">Print your card</button>
+        <button id="print">Print your card</button>
 
 
         <script>
@@ -546,9 +464,8 @@
                 document.getElementById("logo-p").src = y;
             }
 
-            function pri() {
-                document.getElementById("HEDING").style.display = "block";
-                window.print();
+           document.getElementById("print").onclick function {
+                 alert("Caming soon");       
             }
 
         </script>
